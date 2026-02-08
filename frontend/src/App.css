@@ -6,19 +6,20 @@
   box-sizing: border-box;
   font-family: "Inter", sans-serif;
 }
-/* NAV LINKS RESET */
+
+/* ---------------- NAV LINKS ---------------- */
 
 nav a {
   text-decoration: none;
-  color: #9ca3af;   /* soft gray */
+  color: #fda4af;   /* coral soft */
   font-weight: 500;
   transition: all 0.3s ease;
 }
-nav a:hover {
-  color: #22d3ee;          /* cyan glow */
-  text-shadow: 0 0 8px rgba(34, 211, 238, 0.6);
-}
 
+nav a:hover {
+  color: #fb7185;
+  text-shadow: 0 0 10px rgba(251, 113, 133, 0.7);
+}
 
 /* ---------------- ROOT FULLSCREEN ---------------- */
 
@@ -29,7 +30,7 @@ body,
   height: 100%;
 }
 
-/* ---------------- AI / ETHARA STYLE BACKGROUND ---------------- */
+/* ---------------- SUNSET CORAL BACKGROUND ---------------- */
 
 body {
   color: white;
@@ -40,19 +41,19 @@ body {
 
     radial-gradient(
       circle at 10% 20%,
-      rgba(20, 184, 166, 0.35),
+      rgba(251, 113, 133, 0.35),
       transparent 45%
     ),
 
     radial-gradient(
       circle at 90% 30%,
-      rgba(34, 211, 238, 0.35),
+      rgba(249, 115, 22, 0.35),
       transparent 45%
     ),
 
     radial-gradient(
       circle at 50% 80%,
-      rgba(59, 130, 246, 0.25),
+      rgba(244, 63, 94, 0.25),
       transparent 50%
     ),
 
@@ -69,7 +70,6 @@ body {
 .page-container {
   width: 100%;
   min-height: 100vh;
-
   padding: 80px 120px;
 
   display: flex;
@@ -91,7 +91,7 @@ nav {
   background: rgba(2, 6, 23, 0.7);
   backdrop-filter: blur(12px);
 
-  border-bottom: 1px solid #1f2937;
+  border-bottom: 1px solid #3f1d1d;
 }
 
 /* ---------------- HERO SECTION ---------------- */
@@ -116,8 +116,8 @@ nav {
   background: linear-gradient(
     90deg,
     #ffffff,
-    #22d3ee,
-    #14b8a6
+    #fb7185,
+    #f97316
   );
   background-clip: border-box;
   -webkit-background-clip: text;
@@ -128,7 +128,7 @@ nav {
 
 .hero-section p {
   margin-top: 18px;
-  color: #9ca3af;
+  color: #fecdd3;
   font-size: 18px;
   max-width: 600px;
 }
@@ -137,34 +137,50 @@ nav {
 
 .hero-buttons {
   margin-top: 30px;
-  margin-bottom: 70px;   /* 👈 ADD THIS */
+  margin-bottom: 70px;
   display: flex;
   gap: 16px;
 }
 
+/* PRIMARY BUTTON */
 
 .primary-btn {
   background: linear-gradient(
     90deg,
-    #22d3ee,
-    #14b8a6
+    #fb7185,
+    #f97316
   );
 
-  color: black;
+  color: white;
   padding: 12px 24px;
-  border-radius: 10px;
+  border-radius: 12px;
   font-weight: 600;
   border: none;
   cursor: pointer;
+
+  box-shadow: 0 0 25px rgba(251, 113, 133, 0.4);
+  transition: 0.3s;
 }
+
+.primary-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 40px rgba(249, 115, 22, 0.6);
+}
+
+/* SECONDARY BUTTON */
 
 .secondary-btn {
   background: transparent;
-  border: 1px solid #1f2937;
-  color: white;
+  border: 1px solid #fb7185;
+  color: #fda4af;
   padding: 12px 24px;
-  border-radius: 10px;
+  border-radius: 12px;
   cursor: pointer;
+  transition: 0.3s;
+}
+
+.secondary-btn:hover {
+  background: rgba(251, 113, 133, 0.1);
 }
 
 /* ---------------- STATS GRID ---------------- */
@@ -179,10 +195,10 @@ nav {
 .form-card,
 .table-card,
 .stat-card {
-  background: rgba(15, 23, 42, 0.6);
+  background: rgba(30, 27, 27, 0.6);
   backdrop-filter: blur(14px);
 
-  border: 1px solid #1f2937;
+  border: 1px solid #3f1d1d;
   border-radius: 14px;
 
   padding: 20px;
@@ -195,7 +211,7 @@ nav {
 }
 
 .stat-card p {
-  color: #9ca3af;
+  color: #fda4af;
   margin-bottom: 6px;
 }
 
@@ -207,8 +223,8 @@ nav {
 
 input,
 select {
-  background: rgba(15, 23, 42, 0.6);
-  border: 1px solid #1f2937;
+  background: rgba(30, 27, 27, 0.6);
+  border: 1px solid #3f1d1d;
   color: white;
 
   padding: 10px 14px;
@@ -218,7 +234,7 @@ select {
 input:focus,
 select:focus {
   outline: none;
-  border-color: #22d3ee;
+  border-color: #fb7185;
 }
 
 /* ---------------- BUTTONS ---------------- */
@@ -226,11 +242,11 @@ select:focus {
 button {
   background: linear-gradient(
     90deg,
-    #22d3ee,
-    #14b8a6
+    #fb7185,
+    #f97316
   );
 
-  color: black;
+  color: white;
   padding: 10px 18px;
   border: none;
   border-radius: 8px;
@@ -242,7 +258,7 @@ button:hover {
   opacity: 0.9;
 }
 
-/* Delete button variant */
+/* Delete button */
 
 button.delete-btn {
   background: #ef4444;
@@ -258,9 +274,9 @@ table {
 }
 
 th {
-  color: #9ca3af;
+  color: #fda4af;
   text-align: left;
-  border-bottom: 1px solid #1f2937;
+  border-bottom: 1px solid #3f1d1d;
   padding: 14px 10px;
 }
 
@@ -269,5 +285,5 @@ td {
 }
 
 tbody tr:hover {
-  background: rgba(34, 211, 238, 0.05);
+  background: rgba(251, 113, 133, 0.08);
 }
